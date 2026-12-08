@@ -18,6 +18,11 @@ The data is too large for the repository, so it is referenced here and cleaned b
 - **NOAA GHCN-Daily**, Chicago O'Hare station `USW00094846`: https://www.ncei.noaa.gov/access/search/data-search/daily-summaries
 - **U.S. Census Bureau ACS 5-year detailed tables** (2017–2021 through 2020–2024), by ZIP code tabulation area, through the Census API (a free API key is required).
 
+### Citations
+- City of Chicago. (2026). *311 Service Requests* [Data set]. Chicago Data Portal. https://data.cityofchicago.org/d/v6vf-nfxy
+- Menne, M. J., et al. (2012). *Global Historical Climatology Network – Daily (GHCN-Daily), Version 3* [Data set]. NOAA National Climatic Data Center. https://doi.org/10.7289/V5D21VHZ
+- U.S. Census Bureau. (2022–2026). *American Community Survey 5-year estimates*, Detailed Tables, by ZIP Code Tabulation Area [Data set]. Census Data API. This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
 ## How to run
 1. Open the notebook in Google Colab and mount Google Drive.
 2. Put the 311 export and `USW00094846.csv` in a Drive folder and set `CSV_PATH` in Section 1.
