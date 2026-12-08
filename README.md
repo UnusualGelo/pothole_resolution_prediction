@@ -9,7 +9,6 @@ We study what is associated with how long Chicago's 311 system takes to close po
 |---|---|
 | `chicago_potholes_final_project.ipynb` | All code: data cleaning, EDA, feature building, models, results and conclusions |
 | `report/final_report.pdf` (`.docx`) | 3-page final report |
-| `report/progress_report.pdf` | Progress report (November 2026) |
 | `results/` | Model comparison and tuning tables, and key figures |
 
 ## Data
