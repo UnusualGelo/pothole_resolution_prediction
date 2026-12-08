@@ -1,0 +1,6 @@
+# Raw and generated data are too large for the repository; see README for sources.
+*.csv
+!results/*.csv
+eda_outputs/
+pothole_final_results/
+.ipynb_checkpoints/
